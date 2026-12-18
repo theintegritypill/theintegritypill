@@ -1,7 +1,7 @@
 # Handoff: The Integrity Pill — Lead Magnet Landing Page
 
 ## Overview
-A single-scroll landing page for "The Integrity Pill" (Men Built For More brand), a free 30-page book by Jonathan Livingston. The page pitches the book to men already familiar with "red pill" material, collects name + email in exchange for early access, and releases September 2026.
+A single-scroll landing page for "The Integrity Pill" (Men Built For More brand), a free 30-page book by Jonathan Livingston. The page pitches the book to men already familiar with "red pill" material, collects name + email in exchange for early access, and releases February 2027.
 
 Reconstructed from a Claude-exported static HTML file, preserving the design exactly (copy, layout, typography, imagery, responsive behavior, animations, visual styling) — not redesigned.
 
