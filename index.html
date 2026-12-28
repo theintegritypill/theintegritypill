@@ -491,6 +491,10 @@
   .ip-links a{padding:8px 0;font-size:14.5px;line-height:1.4;color:#d9cebd;text-decoration:underline;text-decoration-color:rgba(232,103,45,.6);text-underline-offset:4px}
   .ip-links a:hover{color:var(--accent-hover)}
   .ip-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  /* the read time beside the eyebrow (Jonathan, Dec 28, 2026). It drops to its own line on a phone */
+  .ip-eyebrow-time{ flex-wrap:wrap; gap:6px 14px; }
+  .ip-read{ display:inline-flex; align-items:center; gap:7px; white-space:nowrap; color: var(--text-body); font-size:.86em; }
+  .ip-read svg{ width:1.15em; height:1.15em; flex:none; }
 </style>
 </head>
 <body>
@@ -524,7 +528,7 @@
       <rect x="66" y="1" width="66" height="28" fill="#d8453d"/>
       <path d="M132,1 L185,1 A14,14 0 0,1 199,15 A14,14 0 0,1 185,29 L132,29 Z" fill="#e8672d"/>
     </svg>
-    <div class="ip-eyebrow" style="margin-bottom:10px;">A LETTER TO THE RED PILL MAN</div>
+    <div class="ip-eyebrow ip-eyebrow-time" style="margin-bottom:10px;"><span>A LETTER TO THE RED PILL MAN</span><span class="ip-read"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.6V8l2.3 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>5 MIN READ</span></div>
     <div class="ip-hero-headline">
       <span class="ip-line-small" style="color:#d8453d;">RED PILL GOT YOU ATTRACTION.</span>
       <span style="color:#f4efe6;">THIS GETS YOU HER</span>
