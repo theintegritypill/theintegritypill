@@ -445,6 +445,14 @@
   .ip-author-photo-wrap img{ width:100%; height:auto; display:block; border-radius:12px; box-shadow: 0 18px 40px rgba(0,0,0,0.4); }
 
   /* ---------- signature / footer ---------- */
+  /* next step: the Relationship Stat Check (after the form, and in the "You're on the list" message) */
+  .ip-next{ width:100%; max-width:600px; margin:56px auto 0; padding:30px 26px 32px; text-align:center; border:1px solid rgba(232,103,45,0.45); border-radius:16px; background:radial-gradient(ellipse at 50% 0%, rgba(232,103,45,0.16), transparent 65%); }
+  .ip-next .ip-eyebrow{ justify-content:center; margin-left:0; }
+  .ip-next-h{ text-wrap:balance; margin-top:12px; font-family:'Anton', sans-serif; font-size:clamp(30px,6vw,42px); line-height:1.05; text-transform:uppercase; color:#f4efe6; }
+  .ip-next p{ margin:14px auto 0; max-width:480px; font-size:17px; line-height:1.6; color:#d9cebd; }
+  .ip-next-btn{ display:inline-block; margin-top:20px; padding:15px 26px; border:2px solid var(--accent); border-radius:10px; font-family:'Anton', sans-serif; font-size:18px; letter-spacing:0.05em; line-height:1.1; color:var(--accent); text-decoration:none; transition:background .2s, color .2s; }
+  .ip-next-btn:hover{ background:var(--accent); color:#0a0806; }
+  .ip-next-line{ display:block; margin-top:16px; padding-top:16px; border-top:1px solid rgba(232,103,45,0.35); font-family:'Poppins', sans-serif; font-size:16px; line-height:1.5; letter-spacing:0; color:#d9cebd; }
   .ip-signature-rule{ width:56px; height:3px; background: var(--accent); margin-top:72px; }
   .ip-signature-name{ font-family: var(--font-display); font-size:26px; color: var(--text-bright); margin-top:22px; }
 
@@ -531,7 +539,7 @@
           <div class="ip-field"><input type="email" id="hf-email" placeholder=" " required name="email"><label for="hf-email">Email</label></div>
           <button type="submit" class="ip-btn-fill">GET EARLY ACCESS</button>
         </form>
-        <div class="ip-form-success" id="heroSuccess">You're on the list. We'll email you the moment early access opens.</div>
+        <div class="ip-form-success" id="heroSuccess">You're on the list. We'll email you the moment early access opens.<span class="ip-next-line">While you wait, find the key that costs you the most with women. Free, 5 minutes.</span><a class="ip-next-btn" href="https://www.menbuiltformore.com/relationship?utm_source=integrity-pill&amp;utm_medium=after-signup">FIND MY WEAKEST KEY</a></div>
         <div class="ip-form-error" id="heroError">Something went wrong. Please try again.</div>
         <p class="ip-microcopy" style="margin-top:24px;">Free. No noise. Just what's worth your attention.</p>
       </div>
@@ -766,12 +774,20 @@
           <div class="ip-field"><input type="email" id="ff-email" placeholder=" " required name="email"><label for="ff-email">Email</label></div>
           <button type="submit" class="ip-btn-fill">GET EARLY ACCESS</button>
         </form>
-        <div class="ip-form-success" id="finalSuccess">You're on the list. We'll email you the moment early access opens.</div>
+        <div class="ip-form-success" id="finalSuccess">You're on the list. We'll email you the moment early access opens.<span class="ip-next-line">While you wait, find the key that costs you the most with women. Free, 5 minutes.</span><a class="ip-next-btn" href="https://www.menbuiltformore.com/relationship?utm_source=integrity-pill&amp;utm_medium=after-signup">FIND MY WEAKEST KEY</a></div>
         <div class="ip-form-error" id="finalError">Something went wrong. Please try again.</div>
         <p class="ip-microcopy" style="margin-top:28px;">Free. No noise. Just what's worth your attention.</p>
       </div>
     </div>
   </div>
+</div>
+
+<!-- NEXT STEP: the Relationship Stat Check. It sits after the form, so early access stays the main action. -->
+<div class="ip-next">
+  <div class="ip-eyebrow">WHILE YOU WAIT</div>
+  <div class="ip-next-h">What are your relationship stats?</div>
+  <p>Six keys decide whether a woman feels lucky to have you, or slowly loses interest. Find your weakest one. Single or in a relationship. Free, 5 minutes.</p>
+  <a class="ip-next-btn" href="https://www.menbuiltformore.com/relationship?utm_source=integrity-pill&amp;utm_medium=page-end">FIND MY WEAKEST KEY</a>
 </div>
 
 <div class="ip-signature-rule"></div>
