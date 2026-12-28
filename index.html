@@ -477,6 +477,20 @@
   }
 
   @media (prefers-reduced-motion: reduce){ *{ animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+  /* Keys to the Kingdom: one small row under the free Stat Check (Jonathan, Dec 28, 2026) */
+  .ip-keys{display:flex;align-items:center;gap:14px;width:100%;max-width:600px;margin:16px auto 0;padding:16px 16px 16px 14px;border:1px solid rgba(244,239,230,0.16);border-radius:16px;background:rgba(13,10,8,0.6);text-decoration:none;color:#f4efe6;transition:border-color .2s,background .2s}
+  .ip-keys img{flex:none;width:60px;height:60px;display:block}
+  .ip-keys-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;text-align:left}
+  .ip-keys small{font-family:var(--font-mono);font-weight:600;font-size:11px;line-height:1.35;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-hover)}
+  .ip-keys b{font-family:var(--font-display);font-weight:400;font-size:24px;line-height:1.05;letter-spacing:.01em;text-transform:uppercase}
+  .ip-keys em{font-style:normal;text-wrap:balance;font-size:14.5px;line-height:1.45;color:#d9cebd}
+  .ip-keys-go{flex:none;width:22px;height:22px;color:var(--accent)}
+  .ip-keys:hover{border-color:rgba(232,103,45,.7);background:rgba(232,103,45,.08)}
+  .ip-home{display:inline-block;line-height:0}.ip-home img{transition:opacity .2s}.ip-home:hover img{opacity:1}
+  .ip-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;margin-top:20px}
+  .ip-links a{padding:8px 0;font-size:14.5px;line-height:1.4;color:#d9cebd;text-decoration:underline;text-decoration-color:rgba(232,103,45,.6);text-underline-offset:4px}
+  .ip-links a:hover{color:var(--accent-hover)}
+  .ip-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 </style>
 </head>
 <body>
@@ -530,13 +544,14 @@
 
     <div class="ip-book-cta">
       <div class="ip-cover-img-wrap">
-        <img class="ip-cover-img" alt="The Integrity Pill book cover, by Jonathan Livingston" src="assets/book-cover.png">
+        <img class="ip-cover-img" alt="The Integrity Pill book cover, by Jonathan Livingston" width="624" height="966" src="assets/book-cover-lit-pill.webp">
       </div>
       <div class="ip-book-cta-content">
         <p class="ip-release-note">The Integrity Pill releases February 2027.</p>
         <form class="ip-optin" id="heroForm" data-form>
           <div class="ip-field"><input type="text" id="hf-name" placeholder=" " required name="firstname"><label for="hf-name">First name</label></div>
           <div class="ip-field"><input type="email" id="hf-email" placeholder=" " required name="email"><label for="hf-email">Email</label></div>
+          <div class="ip-hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
           <button type="submit" class="ip-btn-fill">GET EARLY ACCESS</button>
         </form>
         <div class="ip-form-success" id="heroSuccess">You're on the list. We'll email you the moment early access opens.<span class="ip-next-line">While you wait, find the key that costs you the most with women. Free, 5 minutes.</span><a class="ip-next-btn" href="https://www.menbuiltformore.com/relationship?utm_source=integrity-pill&amp;utm_medium=after-signup">FIND MY WEAKEST KEY</a></div>
@@ -765,13 +780,14 @@
 
     <div class="ip-book-cta ip-closing-book-cta">
       <div class="ip-closing-cover-wrap">
-        <img class="ip-closing-cover" src="assets/book-cover.png" alt="The Integrity Pill book cover, by Jonathan Livingston">
+        <img class="ip-closing-cover" width="624" height="966" src="assets/book-cover-lit-pill.webp" alt="The Integrity Pill book cover, by Jonathan Livingston">
       </div>
       <div class="ip-book-cta-content">
         <p class="ip-release-note">The Integrity Pill releases February 2027.</p>
         <form class="ip-optin" id="finalForm" data-form>
           <div class="ip-field"><input type="text" id="ff-name" placeholder=" " required name="firstname"><label for="ff-name">First name</label></div>
           <div class="ip-field"><input type="email" id="ff-email" placeholder=" " required name="email"><label for="ff-email">Email</label></div>
+          <div class="ip-hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
           <button type="submit" class="ip-btn-fill">GET EARLY ACCESS</button>
         </form>
         <div class="ip-form-success" id="finalSuccess">You're on the list. We'll email you the moment early access opens.<span class="ip-next-line">While you wait, find the key that costs you the most with women. Free, 5 minutes.</span><a class="ip-next-btn" href="https://www.menbuiltformore.com/relationship?utm_source=integrity-pill&amp;utm_medium=after-signup">FIND MY WEAKEST KEY</a></div>
@@ -789,14 +805,26 @@
   <p>Six keys decide whether a woman feels lucky to have you, or slowly loses interest. Find your weakest one. Single or in a relationship. Free, 5 minutes.</p>
   <a class="ip-next-btn" href="https://www.menbuiltformore.com/relationship?utm_source=integrity-pill&amp;utm_medium=page-end">FIND MY WEAKEST KEY</a>
 </div>
+<!-- the paid next step, small, under the free one -->
+<a class="ip-keys" href="https://www.menbuiltformore.com/kingdom?utm_source=integrity-pill&amp;utm_medium=page-end">
+  <img src="assets/badge-keys-to-the-kingdom.svg" alt="" width="60" height="60">
+  <span class="ip-keys-t"><small>Live classes.<span id="keysStart" data-until="2027-02-24T01:00:00Z"> Starts Tuesday, February 23</span></small><b>Keys to the Kingdom</b><em>Be the dream man for your dream woman. 7 live classes in 6 weeks.</em></span>
+  <svg class="ip-keys-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
 
 <div class="ip-signature-rule"></div>
 <div class="ip-signature-name">JONATHAN LIVINGSTON</div>
 
 <!-- Footer -->
 <div class="ip-footer">
-  <img src="assets/footer-logo.png" alt="Men Built For More">
+  <a class="ip-home" href="https://www.menbuiltformore.com/?utm_source=integrity-pill&amp;utm_medium=footer" aria-label="Men Built For More, the website"><img src="assets/footer-logo.png" alt="Men Built For More"></a>
   <div class="ip-footer-caption">MEN BUILT FOR MORE &middot; THE INTEGRITY PILL</div>
+  <nav class="ip-links" aria-label="More from Men Built For More">
+    <a href="https://www.menbuiltformore.com/?utm_source=integrity-pill&amp;utm_medium=footer">Men Built For More</a>
+    <a href="https://www.menbuiltformore.com/relationship?utm_source=integrity-pill&amp;utm_medium=footer">Relationship Stat Check</a>
+    <a href="https://www.menbuiltformore.com/kingdom?utm_source=integrity-pill&amp;utm_medium=footer">Keys to the Kingdom</a>
+    <a href="https://www.menbuiltformore.com/privacy">Privacy</a>
+  </nav>
 </div>
 
 </div>
@@ -830,7 +858,7 @@
       ev.preventDefault();
       errorEl.classList.remove('show');
       const data = new FormData(formEl);
-      const entry = { firstname: data.get('firstname'), email: data.get('email'), ts: new Date().toISOString() };
+      const entry = { firstname: data.get('firstname'), email: data.get('email'), website: data.get('website'), ts: new Date().toISOString() };
 
       if (!OPTIN_ENDPOINT) {
         formEl.classList.add('hide');
@@ -856,6 +884,10 @@
       }
     });
   }
+  // the start date goes away once the first class has begun
+  const ks = document.getElementById('keysStart');
+  if (Date.now() > Date.parse(ks.dataset.until)) ks.remove();
+
   handleOptin(document.getElementById('heroForm'), document.getElementById('heroSuccess'), document.getElementById('heroError'));
   handleOptin(document.getElementById('finalForm'), document.getElementById('finalSuccess'), document.getElementById('finalError'));
 

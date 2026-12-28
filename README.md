@@ -10,7 +10,7 @@ Plain HTML/CSS/vanilla JS, no build step or framework dependency — same approa
 
 - **`index.html`** — the entire page: markup, inline `<style>`, inline `<script>`.
 - **`assets/`** — production image files (the book cover, author photo, and footer logo were originally embedded as base64 data URIs in the Claude export; extracted to real files so the page loads fast and the HTML stays readable):
-  - `book-cover.png` — 3D book cover render (transparent background), shown in the book/early-access section with a hover tilt effect. Swapped to a higher-resolution official render partway through the build; resized to 520px wide to keep the file size reasonable (~550KB) since no local image tooling was available to re-encode it as WebP.
+  - `book-cover-lit-pill.webp` — the book (one lit pill, drawn Dec 28, 2026), shown in the early-access section and the closing section. `book-cover.png` is the old cover, no longer used. `/assets/*` is cached for a year, so a new picture always gets a new file name.
   - `author-photo.jpg` — Jonathan on a podcast/coaching call, shown in the Author card.
   - `footer-logo.png` — Men Built For More mountain mark, shown in the footer.
 - **`vercel.json`** — long-cache header for `/assets/*`.
@@ -45,7 +45,8 @@ const OPTIN_ENDPOINT = '/api/subscribe';
 ```
 
 - Both forms (`#heroForm`, `#finalForm`) POST `{ firstname, email, ts }` as JSON to `/api/subscribe`.
-- `/api/subscribe.js` is a Vercel serverless function that validates the input, then calls the MailerLite API to create or update the subscriber. The MailerLite API token is never present in `index.html` or any client-side code — it's read server-side only, from the Vercel environment variable `MAILERLITE_API_TOKEN`.
+- `/api/subscribe.js` is a Vercel serverless function. It adds the man to MailerLite (token read server-side only, from the Vercel environment variable `MAILERLITE_API_TOKEN`), then calls `https://www.menbuiltformore.com/integrity-pill-signup`, which emails Jonathan the man's name and address and says whether MailerLite took him. The man sees the success state if at least one of the two worked. That function lives in the `menbuiltformore-site` repo (`netlify/functions/integrity-pill.mjs`).
+- The hidden `website` field catches bots.
 - Subscribers are added to (or updated in) the `Integrity Pill — Early Access` MailerLite group.
 - The handler shows the existing success state (`.ip-form-success`) only once the endpoint confirms success, and shows the existing inline error state (`.ip-form-error`) if the request fails, re-enabling the submit button so the user can retry.
 - **Still outstanding before launch**: a real production MailerLite round-trip — one live test submission — has not yet been verified.
@@ -76,6 +77,7 @@ Verified visually and via `scrollWidth`/`clientWidth` checks at 320, 375, 390, 4
 ## Files
 - `index.html` — the full page (markup, styles, script)
 - `assets/` — book cover, author photo, footer logo (extracted from the original base64 export)
+- `api/subscribe.js` — the sign-up form's server code
 - `vercel.json` — static hosting config (asset caching headers)
 
 Open `index.html` directly in a browser to preview, or serve the folder with any static file server.

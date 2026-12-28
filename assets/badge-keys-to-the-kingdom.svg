@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs><linearGradient id="a" x1="0" y1="14" x2="0" y2="84" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFD9B8"></stop><stop offset=".45" stop-color="#F28A4E"></stop><stop offset="1" stop-color="#E06026"></stop></linearGradient></defs>
+<path d="M50 3L91 26.500V73.500L50 97L9 73.500V26.500Z" fill="#120B07" stroke="#E8692F" stroke-width="4" stroke-linejoin="round"></path>
+<g fill="url(#a)">
+<path d="M36.500 35V23.500L43.500 29.500L50 19.500L56.500 29.500L63.500 23.500V35Z" stroke="url(#a)" stroke-width="1.600" stroke-linejoin="round"></path>
+<circle cx="36.500" cy="20.500" r="2.300"></circle><circle cx="50" cy="16.300" r="2.300"></circle><circle cx="63.500" cy="20.500" r="2.300"></circle>
+<path d="M46.200 55H53.800V84H46.200Z"></path>
+<path d="M53.500 68H62.500V73.400H53.500Z"></path>
+<path d="M53.500 78.600H65V84H53.500Z"></path>
+</g>
+<circle cx="50" cy="46" r="8.400" fill="none" stroke="url(#a)" stroke-width="6.600"></circle>
+</svg>
